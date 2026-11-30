@@ -1,0 +1,1 @@
+"""ROCm-Robotics-Sim: Massively Parallel Drone Physics & RL Simulator\nEngineered for AMD ROCm & PyTorch HIP\n"""\n__version__ = "0.1.0"\n
